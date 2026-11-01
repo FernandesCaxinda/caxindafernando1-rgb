@@ -56,34 +56,34 @@
 
 **🐱 My GitHub Data** 
 
-> 📦 98.7 kB Used in GitHub's Storage 
+> 📦 178.2 kB Used in GitHub's Storage 
  > 
-> 🏆 439 Contributions in the Year 2026
+> 🏆 451 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
 > 📜 12 Public Repositories 
  > 
-> 🔑 5 Private Repositories 
+> 🔑 7 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                150 commits         ████████░░░░░░░░░░░░░░░░░   31.65 % 
-🌆 Daytime                157 commits         ████████░░░░░░░░░░░░░░░░░   33.12 % 
-🌃 Evening                138 commits         ███████░░░░░░░░░░░░░░░░░░   29.11 % 
-🌙 Night                  29 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.12 % 
+🌞 Morning                153 commits         ████████░░░░░░░░░░░░░░░░░   31.61 % 
+🌆 Daytime                158 commits         ████████░░░░░░░░░░░░░░░░░   32.64 % 
+🌃 Evening                144 commits         ███████░░░░░░░░░░░░░░░░░░   29.75 % 
+🌙 Night                  29 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.99 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   60 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.66 % 
-Tuesday                  82 commits          ████░░░░░░░░░░░░░░░░░░░░░   17.30 % 
-Wednesday                108 commits         ██████░░░░░░░░░░░░░░░░░░░   22.78 % 
-Thursday                 66 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.92 % 
-Friday                   64 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.50 % 
-Saturday                 49 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.34 % 
-Sunday                   45 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.49 % 
+Monday                   60 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.40 % 
+Tuesday                  82 commits          ████░░░░░░░░░░░░░░░░░░░░░   16.94 % 
+Wednesday                108 commits         ██████░░░░░░░░░░░░░░░░░░░   22.31 % 
+Thursday                 67 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.84 % 
+Friday                   65 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.43 % 
+Saturday                 57 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.78 % 
+Sunday                   45 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.30 % 
 ```
 
 
@@ -114,10 +114,11 @@ No AI Coding Activity Tracked This Week
 **I Mostly Code in Python** 
 
 ```text
-Python                   4 repos             ████████████░░░░░░░░░░░░░   50.00 % 
-HTML                     2 repos             ██████░░░░░░░░░░░░░░░░░░░   25.00 % 
-Assembly                 1 repo              ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
-C                        1 repo              ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
+Python                   4 repos             ███████████░░░░░░░░░░░░░░   44.44 % 
+HTML                     2 repos             ██████░░░░░░░░░░░░░░░░░░░   22.22 % 
+C++                      1 repo              ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
+Assembly                 1 repo              ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
+C                        1 repo              ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
 ```
 
 
@@ -127,7 +128,7 @@ C                        1 repo              ███░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/caxindafernando1-rgb/caxindafernando1-rgb/main/assets/bar_graph.png)
 
 
- Last Updated on 31/10/2026 03:46:28 UTC
+ Last Updated on 01/11/2026 03:55:24 UTC
 <!--END_SECTION:waka-->
 --- 
 <a href="https://github.com/caxindafernando1-rgb" target="_blank">
