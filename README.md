@@ -31,13 +31,20 @@
 
 
   ## <div><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="30px" align="center" alt="Laptop Emoji" /> Technical Skills:</div>
-
+  ## <div><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="30px" align="center" alt="Laptop Emoji" /> Technical Skills:</div>
   ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
  ![c](https://img.shields.io/badge/C/C++-=flat&logo=firebase&logoColor=black)
   ![MicroCForPico](https://img.shields.io/badge/MicroCforPic-=flat&logo=prisma&logoColor=white)
   ![ArduinoIDE](https://img.shields.io/badge/ArduinoIDE-=flat&logo=typeorm&logoColor=RED)
   ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
   ![Proteus](https://img.shields.io/badge/Proteus-flat&logo=docker&logoColor=white) 
+
+  ![ArduinoIDE2](https://img.shields.io/badge/Arduino%20IDE-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+  ![mikroC](https://img.shields.io/badge/mikroC%20for%20PIC-1E88E5?style=for-the-badge&logo=c&logoColor=white)
+  ![EasyEDA](https://img.shields.io/badge/EasyEDA-1765F6?style=for-the-badge&logo=easyeda&logoColor=white)
+  ![PacketTracer](https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+  ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+<br/>
 <br/>
 
 ![gifgithub](https://github.com/user-attachments/assets/54dc1f7a-f327-43ab-ae9c-58c7421eee39)
