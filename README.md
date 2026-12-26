@@ -1,8 +1,14 @@
-<h1>
+<a name="top"></a>
+
+<h1 align="center">
    🙃 Fernando Caxida
 </h1>
 
-<p>
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=0A66C2&center=true&vCenter=true&width=600&lines=Electronics+%26+Telecommunications+Student;Learning+Networking+%26+Dev+Skills;Arduino+%E2%80%A2+mikroC+%E2%80%A2+Python+%E2%80%A2+Networking;Always+Learning.+Always+Building." alt="Typing animation"/>
+</div>
+
+<p align="center">
   👨‍💻 Electronics and Telecommunications student with hands-on experience as a satellite dish technician, now building a career path in software development and networking.
 </p>
 
@@ -45,6 +51,34 @@
 
 <br/>
 
+## <div>🚀 Featured Projects:</div>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌡️ Temperature Monitoring System</h3>
+      <p>An embedded system built with mikroC for PIC that reads live temperature data from a sensor and displays the readings in real time. The circuit was designed and tested in Proteus before being deployed to the physical microcontroller.</p>
+      <p>
+        <img src="https://img.shields.io/badge/mikroC%20for%20PIC-1E88E5?style=flat-square&logo=c&logoColor=white" />
+        <img src="https://img.shields.io/badge/PIC%20Microcontroller-1E88E5?style=flat-square" />
+        <img src="https://img.shields.io/badge/Proteus-FF6600?style=flat-square" />
+      </p>
+      <a href="https://github.com/caxindafernando1-rgb/cursoMicroCForPic" target="_blank"><img src="https://img.shields.io/badge/VIEW-PRIVATE%20REPO-555555?style=for-the-badge&logo=lock&logoColor=white" alt="Private Repo"/></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔐 Sequential Lock</h3>
+      <p>An electronic sequential combination lock built around a microcontroller, keypad input, and digital output logic for access control. Designed and simulated in Proteus, combining embedded C logic with practical circuit design.</p>
+      <p>
+        <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" />
+        <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" />
+        <img src="https://img.shields.io/badge/Proteus-FF6600?style=flat-square" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
 ![gifgithub](https://github.com/user-attachments/assets/54dc1f7a-f327-43ab-ae9c-58c7421eee39)
 
 <br/>
@@ -54,107 +88,21 @@
 
 ---
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-41%20hrs-blue?style=flat)
-
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-0%20secs-blue?style=flat)
-
-![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
-
-**🐱 My GitHub Data** 
-
-> 📦 278.0 kB Used in GitHub's Storage 
- > 
-> 🏆 524 Contributions in the Year 2026
- > 
-> 🚫 Not Opted to Hire
- > 
-> 📜 15 Public Repositories 
- > 
-> 🔑 9 Private Repositories 
- > 
-**I'm an Early 🐤** 
-
-```text
-🌞 Morning                195 commits         █████████░░░░░░░░░░░░░░░░   34.39 % 
-🌆 Daytime                177 commits         ████████░░░░░░░░░░░░░░░░░   31.22 % 
-🌃 Evening                163 commits         ███████░░░░░░░░░░░░░░░░░░   28.75 % 
-🌙 Night                  32 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.64 % 
-```
-📅 **I'm Most Productive on Wednesday** 
-
-```text
-Monday                   74 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.05 % 
-Tuesday                  94 commits          ████░░░░░░░░░░░░░░░░░░░░░   16.58 % 
-Wednesday                110 commits         █████░░░░░░░░░░░░░░░░░░░░   19.40 % 
-Thursday                 75 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.23 % 
-Friday                   100 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.64 % 
-Saturday                 65 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.46 % 
-Sunday                   49 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.64 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: Africa/Lagos
-
-💬 Programming Languages: 
-Other                    3 hrs 51 mins       █████████████████████████   100.00 % 
-
-🔥 Editors: 
-mikroCforPIC             2 hrs 58 mins       ███████████████████░░░░░░   77.16 % 
-PacketTracerExecutable   27 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.09 % 
-ArduinoIDE               24 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.73 % 
-Copilot CLI              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
-VS Code                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-💻 Operating System: 
-Windows                  3 hrs 51 mins       █████████████████████████   100.00 % 
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-⏱ AI Coding Time: 0 secs (0.03%)
-
-✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
-
-🔤 8,779 Input Tokens, 116 Output Tokens
-
-💵 $0.05 Estimated AI Cost This Week
-
-🧠 1 AI Sessions, 1 AI Prompts
-
-Code                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 36 characters per prompt
-🎯 One-Shot Prompter — average 1 prompts per session
-🚀 High AI Trust — 0% of changed lines were hand-edited
-```
-
-**I Mostly Code in Python** 
-
-```text
-Python                   5 repos             ██████████░░░░░░░░░░░░░░░   38.46 % 
-JavaScript               1 repo              ██░░░░░░░░░░░░░░░░░░░░░░░   07.69 % 
-Shell                    1 repo              ██░░░░░░░░░░░░░░░░░░░░░░░   07.69 % 
-C++                      1 repo              ██░░░░░░░░░░░░░░░░░░░░░░░   07.69 % 
-Rocq Prover              1 repo              ██░░░░░░░░░░░░░░░░░░░░░░░   07.69 % 
-```
-
-
-
-**Timeline**
-
-![Lines of Code chart](https://raw.githubusercontent.com/caxindafernando1-rgb/caxindafernando1-rgb/main/assets/bar_graph.png)
-
-
- Last Updated on 26/12/2026 07:52:09 UTC
 <!--END_SECTION:waka-->
 ---
 
 <a href="https://github.com/caxindafernando1-rgb" target="_blank">
   <img align="right" src="https://img.icons8.com/material-outlined/24/ffffff/github.png" alt="GitHub Icon">
 </a>
+
+<br/><br/>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:06B6D4,50:7C3AED,100:0A66C2&section=footer" width="100%" alt="footer"/>
+</p>
+
+<p align="right">
+  <a href="#top">
+    <img src="https://img.shields.io/badge/⬆️_Back_to_Top-0078D4?style=for-the-badge&logo=github&logoColor=white" alt="Back to Top">
+  </a>
+</p>
