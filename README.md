@@ -77,10 +77,8 @@
 
 <td align="center" width="33%">
 <h4>🏫 Sistema Escolar</h4>
-<p>An embedded school management system built to register and control academic data on a microcontroller.</p>
-<img src="https://img.shields.io/badge/mikroC%20for%20PIC-1E88E5?style=flat-square" /><br/>
-<img src="https://img.shields.io/badge/EasyEDA-1765F6?style=flat-square" />
-<img src="https://img.shields.io/badge/Proteus-FF6600?style=flat-square" /><br/>
+<p>A school management system built in Python to register and manage academic data.</p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /><br/>
 <img src="https://img.shields.io/badge/PRIVATE-555555?style=for-the-badge&logo=lock&logoColor=white" alt="Private"/>
 </td>
 
