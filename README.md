@@ -151,6 +151,104 @@
 
 ---
 <!--START_SECTION:waka-->
+![Code Time](http://img.shields.io/badge/Code%20Time-41%20hrs-blue?style=flat)
+
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-0%20secs-blue?style=flat)
+
+![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
+
+**🐱 My GitHub Data** 
+
+> 📦 278.0 kB Used in GitHub's Storage 
+ > 
+> 🏆 533 Contributions in the Year 2026
+ > 
+> 🚫 Not Opted to Hire
+ > 
+> 📜 17 Public Repositories 
+ > 
+> 🔑 9 Private Repositories 
+ > 
+**I'm an Early 🐤** 
+
+```text
+🌞 Morning                202 commits         █████████░░░░░░░░░░░░░░░░   35.19 % 
+🌆 Daytime                177 commits         ████████░░░░░░░░░░░░░░░░░   30.84 % 
+🌃 Evening                163 commits         ███████░░░░░░░░░░░░░░░░░░   28.40 % 
+🌙 Night                  32 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.57 % 
+```
+📅 **I'm Most Productive on Wednesday** 
+
+```text
+Monday                   74 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.89 % 
+Tuesday                  94 commits          ████░░░░░░░░░░░░░░░░░░░░░   16.38 % 
+Wednesday                110 commits         █████░░░░░░░░░░░░░░░░░░░░   19.16 % 
+Thursday                 75 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.07 % 
+Friday                   100 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.42 % 
+Saturday                 72 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.54 % 
+Sunday                   49 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.54 % 
+```
+
+
+📊 **This Week I Spent My Time On** 
+
+```text
+🕑︎ Time Zone: Africa/Lagos
+
+💬 Programming Languages: 
+Other                    3 hrs 51 mins       █████████████████████████   100.00 % 
+
+🔥 Editors: 
+mikroCforPIC             2 hrs 58 mins       ███████████████████░░░░░░   77.16 % 
+PacketTracerExecutable   27 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.09 % 
+ArduinoIDE               24 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.73 % 
+Copilot CLI              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
+VS Code                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+💻 Operating System: 
+Windows                  3 hrs 51 mins       █████████████████████████   100.00 % 
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+⏱ AI Coding Time: 0 secs (0.03%)
+
+✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
+
+🔤 8,779 Input Tokens, 116 Output Tokens
+
+💵 $0.05 Estimated AI Cost This Week
+
+🧠 1 AI Sessions, 1 AI Prompts
+
+Code                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
+📝 Concise Prompter — average 36 characters per prompt
+🎯 One-Shot Prompter — average 1 prompts per session
+🚀 High AI Trust — 0% of changed lines were hand-edited
+```
+
+**I Mostly Code in Python** 
+
+```text
+Python                   6 repos             ███████████░░░░░░░░░░░░░░   42.86 % 
+JavaScript               1 repo              ██░░░░░░░░░░░░░░░░░░░░░░░   07.14 % 
+Shell                    1 repo              ██░░░░░░░░░░░░░░░░░░░░░░░   07.14 % 
+C++                      1 repo              ██░░░░░░░░░░░░░░░░░░░░░░░   07.14 % 
+Rocq Prover              1 repo              ██░░░░░░░░░░░░░░░░░░░░░░░   07.14 % 
+```
+
+
+
+**Timeline**
+
+![Lines of Code chart](https://raw.githubusercontent.com/caxindafernando1-rgb/caxindafernando1-rgb/main/assets/bar_graph.png)
+
+
+ Last Updated on 26/12/2026 08:58:13 UTC
 <!--END_SECTION:waka-->
 ---
 
