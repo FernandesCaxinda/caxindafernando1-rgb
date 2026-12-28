@@ -155,38 +155,38 @@
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-0%20secs-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-34-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 278.6 kB Used in GitHub's Storage 
+> 📦 274.3 kB Used in GitHub's Storage 
  > 
-> 🏆 537 Contributions in the Year 2026
+> 🏆 523 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
-> 📜 18 Public Repositories 
+> 📜 14 Public Repositories 
  > 
 > 🔑 9 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                202 commits         █████████░░░░░░░░░░░░░░░░   35.13 % 
-🌆 Daytime                177 commits         ████████░░░░░░░░░░░░░░░░░   30.78 % 
-🌃 Evening                164 commits         ███████░░░░░░░░░░░░░░░░░░   28.52 % 
-🌙 Night                  32 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.57 % 
+🌞 Morning                199 commits         █████████░░░░░░░░░░░░░░░░   35.28 % 
+🌆 Daytime                177 commits         ████████░░░░░░░░░░░░░░░░░   31.38 % 
+🌃 Evening                156 commits         ███████░░░░░░░░░░░░░░░░░░   27.66 % 
+🌙 Night                  32 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.67 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   74 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.87 % 
-Tuesday                  94 commits          ████░░░░░░░░░░░░░░░░░░░░░   16.35 % 
-Wednesday                110 commits         █████░░░░░░░░░░░░░░░░░░░░   19.13 % 
-Thursday                 75 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.04 % 
-Friday                   100 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.39 % 
-Saturday                 73 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.70 % 
-Sunday                   49 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.52 % 
+Monday                   74 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.12 % 
+Tuesday                  94 commits          ████░░░░░░░░░░░░░░░░░░░░░   16.67 % 
+Wednesday                110 commits         █████░░░░░░░░░░░░░░░░░░░░   19.50 % 
+Thursday                 75 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.30 % 
+Friday                   93 commits          ████░░░░░░░░░░░░░░░░░░░░░   16.49 % 
+Saturday                 69 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.23 % 
+Sunday                   49 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.69 % 
 ```
 
 
@@ -234,11 +234,11 @@ Code                     0 lines             ░░░░░░░░░░░�
 **I Mostly Code in Python** 
 
 ```text
-Python                   6 repos             ███████████░░░░░░░░░░░░░░   42.86 % 
-JavaScript               1 repo              ██░░░░░░░░░░░░░░░░░░░░░░░   07.14 % 
-Shell                    1 repo              ██░░░░░░░░░░░░░░░░░░░░░░░   07.14 % 
-C++                      1 repo              ██░░░░░░░░░░░░░░░░░░░░░░░   07.14 % 
-Rocq Prover              1 repo              ██░░░░░░░░░░░░░░░░░░░░░░░   07.14 % 
+Python                   4 repos             █████████░░░░░░░░░░░░░░░░   36.36 % 
+Shell                    1 repo              ██░░░░░░░░░░░░░░░░░░░░░░░   09.09 % 
+C++                      1 repo              ██░░░░░░░░░░░░░░░░░░░░░░░   09.09 % 
+Rocq Prover              1 repo              ██░░░░░░░░░░░░░░░░░░░░░░░   09.09 % 
+HLASM                    1 repo              ██░░░░░░░░░░░░░░░░░░░░░░░   09.09 % 
 ```
 
 
@@ -248,7 +248,7 @@ Rocq Prover              1 repo              ██░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/caxindafernando1-rgb/caxindafernando1-rgb/main/assets/bar_graph.png)
 
 
- Last Updated on 27/12/2026 03:57:38 UTC
+ Last Updated on 28/12/2026 04:25:13 UTC
 <!--END_SECTION:waka-->
 ---
 
